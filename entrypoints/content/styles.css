@@ -1,0 +1,7 @@
+ytd-watch-flexy #columns #secondary {
+	position: sticky;
+	top: var(--ytd-masthead-height, var(--ytd-toolbar-height));
+	box-sizing: border-box;
+	max-height: calc(100vh - var(--ytd-masthead-height, var(--ytd-toolbar-height)));
+	overflow: scroll;
+}
